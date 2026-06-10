@@ -1,0 +1,14 @@
+# Omakase Ruby styling for Rails — matches the style the engine was written in.
+inherit_gem: { rubocop-rails-omakase: rubocop.yml }
+
+AllCops:
+  TargetRubyVersion: 3.1
+  SuggestExtensions: false
+  Exclude:
+    - "test/dummy/**/*"
+    - "bin/**/*"
+    - "vendor/**/*"
+
+# House style: no padding inside array brackets — `["a", "b"]`, not `[ "a", "b" ]`.
+Layout/SpaceInsideArrayLiteralBrackets:
+  Enabled: false
